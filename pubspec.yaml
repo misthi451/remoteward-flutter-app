@@ -1,0 +1,28 @@
+name: remoteward_flutter_app
+description: Employee/Lead Manager - BLoC, Firebase Auth, SQLite, CSV export/import
+publish_to: 'none'
+version: 1.0.0+1
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_bloc: ^8.1.6
+  equatable: ^2.0.5
+  firebase_core: ^3.6.0
+  firebase_auth: ^5.3.1
+  google_sign_in: ^6.2.1
+  sqflite: ^2.3.3
+  path: ^1.9.0
+  csv: ^6.0.0
+  path_provider: ^2.1.4
+  share_plus: ^10.0.2
+  file_picker: ^8.1.2
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  bloc_test: ^9.1.7
+  mocktail: ^0.5.4
+  sqflite_common_ffi: ^2.3.3
+flutter:
+  uses-material-design: true
